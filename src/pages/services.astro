@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import CTASection from '../sections/CTASection.astro';
+
+const services = [
+  {
+    title: "Embedded Systems Development",
+    description: "Complete embedded systems solutions from architecture design to implementation, delivering reliable and efficient hardware-software integration. We handle everything from microcontroller selection to system optimization.",
+    icon: "⚡"
+  },
+  {
+    title: "Firmware Architecture & Development",
+    description: "Expert firmware design and development for microcontrollers, ensuring optimal performance, reliability, and maintainability. Our firmware solutions are production-ready and thoroughly tested.",
+    icon: "💻"
+  },
+  {
+    title: "PCB Design & Hardware Engineering",
+    description: "Professional PCB design, layout, and hardware engineering services with industry-standard tools and best practices. From schematic design to manufacturing-ready files.",
+    icon: "🔌"
+  },
+  {
+    title: "IoT Product Development",
+    description: "End-to-end IoT solutions including sensor integration, connectivity, cloud integration, and mobile applications. We build complete IoT ecosystems that work seamlessly together.",
+    icon: "📡"
+  },
+  {
+    title: "Mechanical Design & Prototype Fabrication",
+    description: "Comprehensive mechanical design services and rapid prototyping to bring your physical product concepts to life. We handle 3D modeling, prototyping, and design validation.",
+    icon: "🔧"
+  },
+  {
+    title: "Complete End-to-End Product Development",
+    description: "Full product development lifecycle from concept to production, managing all aspects of hardware, firmware, and software integration. One team, complete solution.",
+    icon: "🚀"
+  }
+];
+---
+
+<BaseLayout 
+  title="Our Services - Apexion Electronics"
+  description="Embedded systems, firmware development, PCB design, IoT solutions, and complete end-to-end product development"
+>
+  <section class="py-16 md:py-24" style="background-color: #0F1F3D;">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center text-white">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+          Our Services
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
+          Engineering Excellence. Innovative Solutions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        {services.map((service) => (
+          <ServiceCard 
+            title={service.title}
+            description={service.description}
+            icon={service.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTASection 
+    title="Ready to Start Your Project?"
+    subtitle="Contact us today to discuss how we can help bring your engineering ideas to life"
+  />
+</BaseLayout>
+

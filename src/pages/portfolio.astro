@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PortfolioCard from '../components/PortfolioCard.astro';
+import CTASection from '../sections/CTASection.astro';
+
+const portfolioItems = [
+  {
+    title: "Smart Sensor Hub",
+    description: "Advanced multi-sensor data acquisition system with real-time processing and wireless connectivity. Features include temperature, humidity, pressure, and motion sensors with cloud integration.",
+    imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop",
+    category: "Embedded Systems"
+  },
+  {
+    title: "Industrial Controller Unit",
+    description: "Robust industrial control system with PLC integration, HMI interface, and real-time monitoring capabilities. Designed for harsh industrial environments with high reliability requirements.",
+    imageUrl: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=600&fit=crop",
+    category: "Industrial"
+  },
+  {
+    title: "IoT Monitoring Device",
+    description: "Complete IoT solution for remote monitoring applications. Includes sensor integration, edge computing, cellular connectivity, and cloud-based analytics dashboard.",
+    imageUrl: "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=800&h=600&fit=crop",
+    category: "IoT"
+  },
+  {
+    title: "Custom Motor Control System",
+    description: "Precision motor control system with advanced algorithms for speed, torque, and position control. Features include encoder feedback, safety interlocks, and communication interfaces.",
+    imageUrl: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&h=600&fit=crop",
+    category: "Motor Control"
+  },
+  {
+    title: "Wireless Data Logger",
+    description: "Low-power wireless data logging system for field applications. Features long battery life, multiple sensor inputs, and reliable data transmission with backup storage.",
+    imageUrl: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=600&fit=crop",
+    category: "Data Acquisition"
+  },
+  {
+    title: "Embedded Display Controller",
+    description: "High-performance embedded controller with touch display interface. Optimized for user interaction with responsive UI and efficient power management.",
+    imageUrl: "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=800&h=600&fit=crop",
+    category: "Embedded Systems"
+  },
+  {
+    title: "Power Management Module",
+    description: "Intelligent power management and battery charging system with multiple power sources. Features include solar input, USB charging, and load management algorithms.",
+    imageUrl: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=600&fit=crop",
+    category: "Power Systems"
+  },
+  {
+    title: "Communication Gateway",
+    description: "Multi-protocol communication gateway supporting Wi-Fi, Bluetooth, and cellular connectivity. Enables seamless integration between local devices and cloud services.",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop",
+    category: "Communication"
+  },
+  {
+    title: "Automated Test System",
+    description: "Complete automated testing solution for production line quality control. Includes test fixture design, control software, and data management system.",
+    imageUrl: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=600&fit=crop",
+    category: "Test Systems"
+  }
+];
+---
+
+<BaseLayout 
+  title="Our Portfolio - Apexion Electronics"
+  description="Explore our successful engineering projects and innovative solutions in embedded systems, firmware, and hardware design"
+>
+  <section class="py-16 md:py-24" style="background-color: #0F1F3D;">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center text-white">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+          Our Portfolio
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
+          Showcasing our successful projects and engineering excellence
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        {portfolioItems.map((item) => (
+          <PortfolioCard 
+            title={item.title}
+            description={item.description}
+            imageUrl={item.imageUrl}
+            category={item.category}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTASection 
+    title="Have a Project in Mind?"
+    subtitle="Let's discuss how we can bring your engineering ideas to life"
+  />
+</BaseLayout>
+

@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CTASection from '../sections/CTASection.astro';
+---
+
+<BaseLayout 
+  title="About Us - Apexion Electronics"
+  description="Learn about Apexion Electronics - engineering excellence and innovative solutions in embedded systems, firmware, and hardware design"
+>
+  <section class="py-16 md:py-24" style="background-color: #0F1F3D;">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center text-white">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+          About Us
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
+          Engineering Excellence. Innovative Solutions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto">
+        <div class="prose prose-lg max-w-none">
+          <h2 class="text-3xl md:text-4xl font-bold mb-6" style="color: #0F1F3D;">Our Story</h2>
+          <div class="w-24 h-1 mb-6" style="background-color: #D4A656;"></div>
+          <p class="text-gray-600 leading-relaxed mb-6 text-lg">
+            Businesses trust Apexion because we turn ideas into reliable, real-world products. With over a decade of hands-on experience, we build solutions that perform where it matters most. Our innovation is always purposeful — designed to create value, longevity, and future-ready growth.
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-6 text-lg">
+            We specialize in delivering end-to-end engineering solutions, from initial concept and design 
+            to prototyping, testing, and production support. Our client-centric approach ensures that every 
+            project is tailored to meet specific business needs while maintaining the highest standards 
+            of quality and performance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-24" style="background: linear-gradient(to bottom right, #f8f9fa, #e9ecef);">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center" style="color: #0F1F3D;">Company Metrics</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <div class="text-4xl font-bold mb-2" style="color: #D4A656;">10+</div>
+            <p class="text-gray-600 font-semibold">Years Experience</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <div class="text-4xl font-bold mb-2" style="color: #D4A656;">20+</div>
+            <p class="text-gray-600 font-semibold">Projects Delivered</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <div class="text-4xl font-bold mb-2" style="color: #D4A656;">100%</div>
+            <p class="text-gray-600 font-semibold">Client Satisfaction</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <div class="text-4xl font-bold mb-2" style="color: #D4A656;">24/7</div>
+            <p class="text-gray-600 font-semibold">Support Available</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTASection />
+</BaseLayout>
+

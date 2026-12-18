@@ -577,6 +577,165 @@ select {
   }
 }
 
+/* ---------- Exploded 3D assembly (hero) ---------------------------------- */
+@property --gap {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+.exploded {
+  position: relative;
+  width: min(100%, 620px);
+  aspect-ratio: 1.15 / 1;
+  margin-left: auto;
+  transform-style: preserve-3d;
+  transform: rotateX(58deg) rotateZ(-32deg);
+  --gap: 0px;
+  animation: explode 2.6s 0.5s var(--ease-out) forwards;
+}
+
+.exploded::after {
+  content: "";
+  position: absolute;
+  inset: 40% 10% -6% 10%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(70, 150, 220, 0.45), transparent 75%);
+  filter: blur(16px);
+  transform: translateZ(-60px);
+  pointer-events: none;
+}
+
+.layer {
+  position: absolute;
+  inset: 14% 12%;
+  border-radius: 14px;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+.layer-top {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 14px, rgba(0, 0, 0, 0.35) 14px 16px),
+    linear-gradient(135deg, #e7edf2 0%, #9aa8b5 38%, #55636f 70%, #c9d3dc 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 30px 40px rgba(0, 0, 0, 0.45);
+  transform: translateZ(calc(var(--gap) * 2.4));
+}
+
+.layer-top .vent {
+  position: absolute;
+  height: 9px;
+  width: 42%;
+  left: 12%;
+  border-radius: 4px;
+  background: #0b1822;
+  transform: skewX(-18deg);
+}
+
+.layer-top .vent:nth-child(1) { top: 16%; }
+.layer-top .vent:nth-child(2) { top: 30%; left: 20%; }
+.layer-top .vent:nth-child(3) { top: 44%; left: 28%; }
+.layer-top .vent:nth-child(4) { top: 58%; left: 36%; }
+
+.screw {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f4f8fb, #6d7b88 60%, #3a4753);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.45);
+}
+
+.screw.s1 { top: 8%; left: 6%; }
+.screw.s2 { bottom: 8%; right: 6%; }
+
+.layer-pcb {
+  background:
+    radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.14), transparent 40%),
+    linear-gradient(160deg, #0f6b3e 0%, #0a4a2b 60%, #083a22 100%);
+  box-shadow: 0 26px 36px rgba(0, 0, 0, 0.5), 0 0 40px rgba(60, 150, 230, 0.25);
+  transform: translateZ(calc(var(--gap) * 1.2));
+  background-image:
+    linear-gradient(rgba(200, 175, 110, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200, 175, 110, 0.35) 1px, transparent 1px),
+    radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.14), transparent 40%),
+    linear-gradient(160deg, #0f6b3e 0%, #0a4a2b 60%, #083a22 100%);
+  background-size: 22px 22px, 22px 22px, auto, auto;
+}
+
+.chip {
+  position: absolute;
+  background: linear-gradient(145deg, #2c323a, #0d1014);
+  border-radius: 4px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.chip.main {
+  width: 26%;
+  height: 26%;
+  left: 36%;
+  top: 34%;
+  border: 1px solid rgba(189, 145, 66, 0.45);
+}
+
+.chip.c2 { width: 11%; height: 11%; left: 16%; top: 22%; }
+.chip.c3 { width: 9%; height: 14%; left: 62%; top: 62%; }
+.chip.c4 { width: 13%; height: 8%; left: 70%; top: 18%; }
+
+.header-pins {
+  position: absolute;
+  width: 34%;
+  height: 7%;
+  left: 14%;
+  bottom: 14%;
+  background: repeating-linear-gradient(90deg, #d1a353 0 4px, transparent 4px 8px), #101418;
+  border-radius: 2px;
+}
+
+.usb {
+  position: absolute;
+  width: 10%;
+  height: 14%;
+  left: 4%;
+  top: 40%;
+  background: linear-gradient(#c8ced4, #7d8790);
+  border-radius: 2px;
+}
+
+.mount {
+  position: absolute;
+  width: 8%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 3px solid #d1a353;
+  background: #0a3b22;
+}
+
+.mount.m1 { right: 8%; top: 8%; }
+.mount.m2 { left: 8%; bottom: 8%; }
+
+.layer-base {
+  background: linear-gradient(160deg, #6b7885, #2b343d 55%, #161d24);
+  box-shadow: 0 40px 50px rgba(0, 0, 0, 0.55);
+  transform: translateZ(0);
+}
+
+.layer-base .rim {
+  position: absolute;
+  inset: 6%;
+  border-radius: 10px;
+  border: 2px solid rgba(210, 220, 230, 0.25);
+}
+
+@keyframes explode {
+  from {
+    --gap: 0px;
+  }
+  to {
+    --gap: 46px;
+  }
+}
+
 /* ---------- Capability rail ---------------------------------------------- */
 .capability-rail {
   position: relative;

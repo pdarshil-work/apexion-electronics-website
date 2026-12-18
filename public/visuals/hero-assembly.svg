@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" role="img" aria-label="Illustrative exploded electronics assembly placeholder">
+  <defs>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2f7fc0" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#2f7fc0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d9a84e" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#d9a84e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pcbTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a6aa3"/><stop offset="100%" stop-color="#0a3257"/>
+    </linearGradient>
+    <linearGradient id="pcbSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b3a60"/><stop offset="100%" stop-color="#05182a"/>
+    </linearGradient>
+    <linearGradient id="metalTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f7fa"/><stop offset="45%" stop-color="#a6b2bd"/><stop offset="100%" stop-color="#5b6772"/>
+    </linearGradient>
+    <linearGradient id="metalSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c8894"/><stop offset="100%" stop-color="#3b4550"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".38"/><stop offset="60%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="baseTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a4854"/><stop offset="100%" stop-color="#141c24"/>
+    </linearGradient>
+    <linearGradient id="baseSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2731"/><stop offset="100%" stop-color="#070b0f"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a414a"/><stop offset="100%" stop-color="#07090c"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2f5"/><stop offset="100%" stop-color="#7f8a95"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbe7a6"/><stop offset="100%" stop-color="#a97a2c"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f3d68c"/><stop offset="50%" stop-color="#b98a3e"/><stop offset="100%" stop-color="#6e4e1d"/>
+    </linearGradient>
+    <linearGradient id="capBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6e4a16"/><stop offset="45%" stop-color="#c9963f"/><stop offset="100%" stop-color="#5a3a10"/>
+    </linearGradient>
+    <radialGradient id="capTop" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f6e1a4"/><stop offset="100%" stop-color="#8a5f1c"/>
+    </radialGradient>
+    <radialGradient id="screw" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#8d9aa6"/><stop offset="100%" stop-color="#3a444e"/>
+    </radialGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="480" cy="330" rx="430" ry="300" fill="url(#glowBlue)"/>
+  <ellipse cx="760" cy="150" rx="220" ry="160" fill="url(#glowGold)"/>
+  <ellipse cx="480" cy="662" rx="330" ry="26" fill="#000" opacity=".55" filter="url(#soft)"/>
+
+  <g transform="translate(15,17)">
+    <g filter="url(#drop)">
+      <polygon points="150.0,470.0 450.0,620.0 450.0,646.0 150.0,496.0" fill="url(#baseSide)"/>
+<polygon points="450.0,620.0 780.0,510.0 780.0,536.0 450.0,646.0" fill="url(#baseSide)"/>
+      <polygon points="150.0,470.0 480.0,360.0 780.0,510.0 450.0,620.0" fill="url(#baseTop)" />
+      <polygon points="187.2,477.6 490.8,376.4 742.8,502.4 439.2,603.6" fill="#0e151c" opacity=".55"/>
+      <polyline points="187.2,477.6 490.8,376.4 742.8,502.4 439.2,603.6 187.2,477.6" fill="none" stroke="#9fb0bf" stroke-opacity=".35" stroke-width="1.6"/>
+      <circle cx="187.5" cy="475.0" r="9" fill="#070b0f" stroke="#7d8c99" stroke-width="2"/>
+      <circle cx="484.5" cy="376.0" r="9" fill="#070b0f" stroke="#7d8c99" stroke-width="2"/>
+      <circle cx="445.5" cy="604.0" r="9" fill="#070b0f" stroke="#7d8c99" stroke-width="2"/>
+      <circle cx="742.5" cy="505.0" r="9" fill="#070b0f" stroke="#7d8c99" stroke-width="2"/>
+    </g>
+    <rect x="181.5" y="343.0" width="12" height="132.0" rx="3" fill="url(#brass)"/>
+<rect x="478.5" y="244.0" width="12" height="132.0" rx="3" fill="url(#brass)"/>
+<rect x="439.5" y="472.0" width="12" height="132.0" rx="3" fill="url(#brass)"/>
+<rect x="736.5" y="373.0" width="12" height="132.0" rx="3" fill="url(#brass)"/>
+    <g filter="url(#drop)">
+      <polygon points="150.0,330.0 450.0,480.0 450.0,488.0 150.0,338.0" fill="url(#pcbSide)"/>
+<polygon points="450.0,480.0 780.0,370.0 780.0,378.0 450.0,488.0" fill="url(#pcbSide)"/>
+      <polygon points="150.0,330.0 480.0,220.0 780.0,370.0 450.0,480.0" fill="url(#pcbTop)" />
+      <polygon points="162.6,330.8 479.4,225.2 767.4,369.2 450.6,474.8" fill="none" stroke="#e8edf2" stroke-opacity=".28" stroke-width="1.2"/>
+      <polyline points="246.3,347.9 309.0,327.0 333.0,339.0" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <polyline points="426.3,437.9 502.2,412.6 478.2,400.6" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <polyline points="504.6,336.8 531.0,328.0 471.0,298.0 510.6,284.8" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <polyline points="462.6,315.8 561.6,282.8" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <polyline points="531.0,383.0 567.0,401.0" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <polyline points="432.0,361.0 382.5,377.5 370.5,371.5" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <polyline points="246.0,323.0 276.0,338.0" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <polyline points="580.2,341.6 622.2,362.6 675.0,345.0" fill="none" stroke="#d9b56e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+      <circle cx="333.0" cy="339.0" r="2.6" fill="#f1d28a"/>
+      <circle cx="478.2" cy="400.6" r="2.6" fill="#f1d28a"/>
+      <circle cx="510.6" cy="284.8" r="2.6" fill="#f1d28a"/>
+      <circle cx="561.6" cy="282.8" r="2.6" fill="#f1d28a"/>
+      <circle cx="567.0" cy="401.0" r="2.6" fill="#f1d28a"/>
+      <circle cx="370.5" cy="371.5" r="2.6" fill="#f1d28a"/>
+      <circle cx="276.0" cy="338.0" r="2.6" fill="#f1d28a"/>
+      <circle cx="675.0" cy="345.0" r="2.6" fill="#f1d28a"/>
+      <polygon points="264.6,354.3 274.5,351.0 280.5,354.0 270.6,357.3" fill="#1a1d22" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="299.4,355.2 309.3,351.9 315.3,354.9 305.4,358.2" fill="#cfc6b0" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="354.0,349.5 363.9,346.2 369.9,349.2 360.0,352.5" fill="#1a1d22" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="435.0,390.0 444.9,386.7 450.9,389.7 441.0,393.0" fill="#cfc6b0" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="555.0,395.0 564.9,391.7 570.9,394.7 561.0,398.0" fill="#1a1d22" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="592.8,397.4 602.7,394.1 608.7,397.1 598.8,400.4" fill="#cfc6b0" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="541.8,344.4 551.7,341.1 557.7,344.1 547.8,347.4" fill="#1a1d22" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="514.2,308.6 524.1,305.3 530.1,308.3 520.2,311.6" fill="#cfc6b0" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="537.0,276.0 546.9,272.7 552.9,275.7 543.0,279.0" fill="#1a1d22" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="645.0,330.0 654.9,326.7 660.9,329.7 651.0,333.0" fill="#cfc6b0" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="349.8,303.4 359.7,300.1 365.7,303.1 355.8,306.4" fill="#1a1d22" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="390.0,285.0 399.9,281.7 405.9,284.7 396.0,288.0" fill="#cfc6b0" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="487.8,427.4 497.7,424.1 503.7,427.1 493.8,430.4" fill="#1a1d22" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <polygon points="565.2,306.6 575.1,303.3 581.1,306.3 571.2,309.6" fill="#cfc6b0" stroke="#000" stroke-opacity=".4" stroke-width=".5"/>
+      <ellipse cx="348.2" cy="395.6" rx="10" ry="5" fill="#000" opacity=".5"/>
+      <rect x="337.2" y="379.6" width="18" height="14" rx="2" fill="url(#capBody)"/>
+      <ellipse cx="346.2" cy="379.6" rx="9" ry="4.5" fill="url(#capTop)" stroke="#3a2a10" stroke-width=".8"/>
+      <ellipse cx="416.0" cy="413.0" rx="10" ry="5" fill="#000" opacity=".5"/>
+      <rect x="405.0" y="397.0" width="18" height="14" rx="2" fill="url(#capBody)"/>
+      <ellipse cx="414.0" cy="397.0" rx="9" ry="4.5" fill="url(#capTop)" stroke="#3a2a10" stroke-width=".8"/>
+      <ellipse cx="469.4" cy="280.2" rx="10" ry="5" fill="#000" opacity=".5"/>
+      <rect x="458.4" y="264.2" width="18" height="14" rx="2" fill="url(#capBody)"/>
+      <ellipse cx="467.4" cy="264.2" rx="9" ry="4.5" fill="url(#capTop)" stroke="#3a2a10" stroke-width=".8"/>
+      <ellipse cx="588.5" cy="320.5" rx="10" ry="5" fill="#000" opacity=".5"/>
+      <rect x="577.5" y="304.5" width="18" height="14" rx="2" fill="url(#capBody)"/>
+      <ellipse cx="586.5" cy="304.5" rx="9" ry="4.5" fill="url(#capTop)" stroke="#3a2a10" stroke-width=".8"/>
+      <ellipse cx="635.0" cy="385.0" rx="10" ry="5" fill="#000" opacity=".5"/>
+      <rect x="624.0" y="369.0" width="18" height="14" rx="2" fill="url(#capBody)"/>
+      <ellipse cx="633.0" cy="369.0" rx="9" ry="4.5" fill="url(#capTop)" stroke="#3a2a10" stroke-width=".8"/>
+      <polygon points="421.8,284.4 444.9,276.7 471.9,290.2 448.8,297.9" fill="url(#silver)" stroke="#2c333b" stroke-width=".8"/>
+      <polyline points="438.6,290.1 455.1,284.6" fill="none" stroke="#4b545e" stroke-width="1"/>
+      <polygon points="347.1,326.8 439.5,296.0 589.5,371.0 497.1,401.8" fill="none" stroke="#e8edf2" stroke-opacity=".3" stroke-width="1"/>
+      <polygon points="354.6,316.8 358.6,315.5 376.6,324.5 372.6,325.8" fill="#c9d1d9"/>
+      <polygon points="504.6,391.8 508.6,390.5 526.6,399.5 522.6,400.8" fill="#c9d1d9"/>
+      <polygon points="364.5,313.5 368.5,312.2 386.5,321.2 382.5,322.5" fill="#c9d1d9"/>
+      <polygon points="514.5,388.5 518.5,387.2 536.5,396.2 532.5,397.5" fill="#c9d1d9"/>
+      <polygon points="374.4,310.2 378.4,308.9 396.4,317.9 392.4,319.2" fill="#c9d1d9"/>
+      <polygon points="524.4,385.2 528.4,383.9 546.4,392.9 542.4,394.2" fill="#c9d1d9"/>
+      <polygon points="384.3,306.9 388.3,305.6 406.3,314.6 402.3,315.9" fill="#c9d1d9"/>
+      <polygon points="534.3,381.9 538.3,380.6 556.3,389.6 552.3,390.9" fill="#c9d1d9"/>
+      <polygon points="394.2,303.6 398.2,302.3 416.2,311.3 412.2,312.6" fill="#c9d1d9"/>
+      <polygon points="544.2,378.6 548.2,377.3 566.2,386.3 562.2,387.6" fill="#c9d1d9"/>
+      <polygon points="404.1,300.3 408.1,299.0 426.1,308.0 422.1,309.3" fill="#c9d1d9"/>
+      <polygon points="554.1,375.3 558.1,374.0 576.1,383.0 572.1,384.3" fill="#c9d1d9"/>
+      <polygon points="414.0,297.0 418.0,295.7 436.0,304.7 432.0,306.0" fill="#c9d1d9"/>
+      <polygon points="564.0,372.0 568.0,370.7 586.0,379.7 582.0,381.0" fill="#c9d1d9"/>
+      <polygon points="358.2,340.6 378.0,334.0 381.6,335.8 361.8,342.4" fill="#c9d1d9"/>
+      <polygon points="450.6,309.8 470.4,303.2 474.0,305.0 454.2,311.6" fill="#c9d1d9"/>
+      <polygon points="376.2,349.6 396.0,343.0 399.6,344.8 379.8,351.4" fill="#c9d1d9"/>
+      <polygon points="468.6,318.8 488.4,312.2 492.0,314.0 472.2,320.6" fill="#c9d1d9"/>
+      <polygon points="394.2,358.6 414.0,352.0 417.6,353.8 397.8,360.4" fill="#c9d1d9"/>
+      <polygon points="486.6,327.8 506.4,321.2 510.0,323.0 490.2,329.6" fill="#c9d1d9"/>
+      <polygon points="412.2,367.6 432.0,361.0 435.6,362.8 415.8,369.4" fill="#c9d1d9"/>
+      <polygon points="504.6,336.8 524.4,330.2 528.0,332.0 508.2,338.6" fill="#c9d1d9"/>
+      <polygon points="430.2,376.6 450.0,370.0 453.6,371.8 433.8,378.4" fill="#c9d1d9"/>
+      <polygon points="522.6,345.8 542.4,339.2 546.0,341.0 526.2,347.6" fill="#c9d1d9"/>
+      <polygon points="448.2,385.6 468.0,379.0 471.6,380.8 451.8,387.4" fill="#c9d1d9"/>
+      <polygon points="540.6,354.8 560.4,348.2 564.0,350.0 544.2,356.6" fill="#c9d1d9"/>
+      <polygon points="466.2,394.6 486.0,388.0 489.6,389.8 469.8,396.4" fill="#c9d1d9"/>
+      <polygon points="558.6,363.8 578.4,357.2 582.0,359.0 562.2,365.6" fill="#c9d1d9"/>
+      <polygon points="366.0,328.0 438.6,303.8 570.6,369.8 498.0,394.0" fill="url(#chip)" stroke="#000" stroke-opacity=".6" stroke-width="1"/>
+      <polygon points="397.2,332.6 450.0,315.0 546.0,363.0 493.2,380.6" fill="#ffffff" opacity=".04"/>
+      <circle cx="384.9" cy="329.2" r="2.4" fill="#8c97a3"/>
+      <polyline points="423.6,351.3 483.0,331.5" fill="none" stroke="#5b6671" stroke-width="1"/>
+      <polyline points="453.6,366.3 513.0,346.5" fill="none" stroke="#5b6671" stroke-width="1"/>
+      <polygon points="249.0,379.5 285.3,367.4 360.3,404.9 324.0,417.0" fill="url(#silver)" stroke="#2c333b" stroke-width=".8"/>
+      <polygon points="273.6,386.3 293.4,379.7 332.4,399.2 312.6,405.8" fill="#05080b"/>
+      <polygon points="221.4,316.2 346.8,274.4 370.8,286.4 245.4,328.2" fill="#121417" stroke="#000" stroke-width=".6"/>
+      <polygon points="235.5,317.8 240.1,316.2 249.1,320.7 244.5,322.3" fill="url(#gold)"/>
+      <polygon points="247.1,313.9 251.7,312.4 260.7,316.9 256.1,318.4" fill="url(#gold)"/>
+      <polygon points="258.6,310.1 263.2,308.5 272.2,313.0 267.6,314.6" fill="url(#gold)"/>
+      <polygon points="270.2,306.2 274.8,304.7 283.8,309.2 279.2,310.7" fill="url(#gold)"/>
+      <polygon points="281.7,302.4 286.3,300.8 295.3,305.3 290.7,306.9" fill="url(#gold)"/>
+      <polygon points="293.3,298.5 297.9,297.0 306.9,301.5 302.3,303.0" fill="url(#gold)"/>
+      <polygon points="304.8,294.6 309.4,293.1 318.4,297.6 313.8,299.1" fill="url(#gold)"/>
+      <polygon points="316.4,290.8 321.0,289.3 330.0,293.8 325.4,295.3" fill="url(#gold)"/>
+      <polygon points="327.9,286.9 332.5,285.4 341.5,289.9 336.9,291.4" fill="url(#gold)"/>
+      <polygon points="339.5,283.1 344.1,281.6 353.1,286.1 348.5,287.6" fill="url(#gold)"/>
+      <polygon points="606.6,387.8 705.6,354.8 744.6,374.3 645.6,407.3" fill="#1d5aa0" stroke="#0a2a4d" stroke-width=".8"/>
+      <circle cx="649.2" cy="389.9" r="5" fill="#0b1a2b" stroke="#c9d1d9" stroke-width="1.2"/>
+      <circle cx="702.0" cy="372.3" r="5" fill="#0b1a2b" stroke="#c9d1d9" stroke-width="1.2"/>
+      <circle cx="187.5" cy="335.0" r="9" fill="url(#gold)"/>
+      <circle cx="187.5" cy="335.0" r="5" fill="#041018"/>
+      <circle cx="484.5" cy="236.0" r="9" fill="url(#gold)"/>
+      <circle cx="484.5" cy="236.0" r="5" fill="#041018"/>
+      <circle cx="445.5" cy="464.0" r="9" fill="url(#gold)"/>
+      <circle cx="445.5" cy="464.0" r="5" fill="#041018"/>
+      <circle cx="742.5" cy="365.0" r="9" fill="url(#gold)"/>
+      <circle cx="742.5" cy="365.0" r="5" fill="#041018"/>
+    </g>
+    <g filter="url(#drop)">
+      <polygon points="150.0,130.0 450.0,280.0 450.0,294.0 150.0,144.0" fill="url(#metalSide)"/>
+<polygon points="450.0,280.0 780.0,170.0 780.0,184.0 450.0,294.0" fill="url(#metalSide)"/>
+      <polygon points="150.0,130.0 480.0,20.0 780.0,170.0 450.0,280.0" fill="url(#metalTop)" />
+      <polygon points="150.0,130.0 480.0,20.0 780.0,170.0 450.0,280.0" fill="url(#sheen)" />
+      <polyline points="150.0,130.0 480.0,20.0 780.0,170.0" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.6"/>
+      <polyline points="269.4,140.2 447.6,80.8" fill="none" stroke="#0a1218" stroke-width="7" stroke-linecap="round"/>
+      <polyline points="275.4,143.2 453.6,83.8" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+      <polyline points="299.4,155.2 477.6,95.8" fill="none" stroke="#0a1218" stroke-width="7" stroke-linecap="round"/>
+      <polyline points="305.4,158.2 483.6,98.8" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+      <polyline points="329.4,170.2 507.6,110.8" fill="none" stroke="#0a1218" stroke-width="7" stroke-linecap="round"/>
+      <polyline points="335.4,173.2 513.6,113.8" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+      <polyline points="359.4,185.2 537.6,125.8" fill="none" stroke="#0a1218" stroke-width="7" stroke-linecap="round"/>
+      <polyline points="365.4,188.2 543.6,128.8" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+      <polyline points="389.4,200.2 567.6,140.8" fill="none" stroke="#0a1218" stroke-width="7" stroke-linecap="round"/>
+      <polyline points="395.4,203.2 573.6,143.8" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+      <polyline points="419.4,215.2 597.6,155.8" fill="none" stroke="#0a1218" stroke-width="7" stroke-linecap="round"/>
+      <polyline points="425.4,218.2 603.6,158.8" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+      <circle cx="187.5" cy="135.0" r="8.5" fill="url(#screw)" stroke="#2a323a" stroke-width="1"/>
+      <line x1="182.5" y1="134.0" x2="192.5" y2="136.0" stroke="#3b444d" stroke-width="1.6"/>
+      <circle cx="484.5" cy="36.0" r="8.5" fill="url(#screw)" stroke="#2a323a" stroke-width="1"/>
+      <line x1="479.5" y1="35.0" x2="489.5" y2="37.0" stroke="#3b444d" stroke-width="1.6"/>
+      <circle cx="445.5" cy="264.0" r="8.5" fill="url(#screw)" stroke="#2a323a" stroke-width="1"/>
+      <line x1="440.5" y1="263.0" x2="450.5" y2="265.0" stroke="#3b444d" stroke-width="1.6"/>
+      <circle cx="742.5" cy="165.0" r="8.5" fill="url(#screw)" stroke="#2a323a" stroke-width="1"/>
+      <line x1="737.5" y1="164.0" x2="747.5" y2="166.0" stroke="#3b444d" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>

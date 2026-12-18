@@ -1,46 +1,31 @@
-# Astro Starter Kit: Basics
+# Apexion Electronics Website
 
-```sh
-npm create astro@latest -- --template basics
+A premium Astro website redesign for Apexion Electronics, retaining the established navy-blue and golden-ochre brand identity.
+
+## Stack
+- Astro 5
+- Tailwind CSS 4 Vite integration
+- Custom responsive CSS
+- Lightweight client-side interactions
+
+## Development
+```bash
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+## Production build
+```bash
+npm run build
+npm run preview
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Important content notes
+- The portfolio page intentionally avoids invented project names, customer claims and stock-photo case studies. Add approved project photographs and case-study copy before launch.
+- Company metrics, testimonials, certifications and team profiles have not been invented. Add only verified and approved information.
+- The contact form currently prepares an email using the visitor's default mail application. For a fully tracked enquiry workflow, connect a secure backend or approved form provider before launch.
+- The hero PCB illustration is an original conceptual SVG illustration, not a photograph of an Apexion customer product.
+- Confirm all service descriptions, phone numbers, email addresses and contact details with the company before deployment.
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Brand assets
+The existing `public/logo.png` is retained and used in the navigation and footer. Brand colours are defined as CSS variables in `src/styles/global.css`.

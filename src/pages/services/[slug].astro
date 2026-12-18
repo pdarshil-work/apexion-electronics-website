@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { services } from '../../data/services.js';
+
+export function getStaticPaths() {
+  return services.map((service) => ({
+    params: { slug: service.slug },
+    props: { service }
+  }));
+}
+
+const { service } = Astro.props;
+---
+<BaseLayout title={`${service.title} | Apexion Electronics`} description={service.intro}>
+<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="/">Home</a> / <a href="/services">Services</a> / {service.eyebrow}</div><span class="eyebrow">{service.eyebrow}</span><h1>{service.title.split(" ").slice(0,-1).join(" ")}<br/><span style="color:#e0bd75">{service.title.split(" ").slice(-1).join("")}.</span></h1><p>{service.intro}</p><a class="btn btn-gold" href="/contact">Discuss This Capability ↗</a></div></section>
+<section class="section light-section"><div class="container split"><div class="split-copy"><span class="eyebrow">The engineering context</span><h2>Designed around the product, not just the component.</h2><p>{service.overview}</p><a class="text-link" href="/services">Explore all services →</a></div><div class="split-visual"><img src="/visuals/pcb-hero.svg" alt="Illustrative electronics product assembly"/></div></div></section>
+<section class="section soft-section"><div class="container"><div class="section-head"><span class="eyebrow">Capabilities</span><h2>How we can contribute.</h2><p>Scope and deliverables are agreed based on the specific product, technical requirements and project stage.</p></div><div class="metric-grid">{service.capabilities.map((item)=><div class="metric-card"><strong>{item}</strong></div>)}</div><div class="section-head" style="margin-top:54px"><span class="eyebrow">Typical work products</span><h2>What the engagement may include.</h2></div><div class="metric-grid">{service.deliverables.map((item)=><div class="metric-card"><strong>{item}</strong></div>)}</div></div></section>
+<section class="cta-band"><div class="container cta-inner"><div><span class="eyebrow">Start with your requirements</span><h2>Let's shape the right approach.</h2><p>Tell us about your product, technical constraints and development goals.</p></div><a class="btn btn-gold" href="/contact">Start a Project ↗</a></div></section>
+</BaseLayout>

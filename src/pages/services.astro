@@ -1,76 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ServiceCard from '../components/ServiceCard.astro';
-import CTASection from '../sections/CTASection.astro';
-
 const services = [
-  {
-    title: "Embedded Systems Development",
-    description: "Complete embedded systems solutions from architecture design to implementation, delivering reliable and efficient hardware-software integration. We handle everything from microcontroller selection to system optimization.",
-    icon: "⚡"
-  },
-  {
-    title: "Firmware Architecture & Development",
-    description: "Expert firmware design and development for microcontrollers, ensuring optimal performance, reliability, and maintainability. Our firmware solutions are production-ready and thoroughly tested.",
-    icon: "💻"
-  },
-  {
-    title: "PCB Design & Hardware Engineering",
-    description: "Professional PCB design, layout, and hardware engineering services with industry-standard tools and best practices. From schematic design to manufacturing-ready files.",
-    icon: "🔌"
-  },
-  {
-    title: "IoT Product Development",
-    description: "End-to-end IoT solutions including sensor integration, connectivity, cloud integration, and mobile applications. We build complete IoT ecosystems that work seamlessly together.",
-    icon: "📡"
-  },
-  {
-    title: "Mechanical Design & Prototype Fabrication",
-    description: "Comprehensive mechanical design services and rapid prototyping to bring your physical product concepts to life. We handle 3D modeling, prototyping, and design validation.",
-    icon: "🔧"
-  },
-  {
-    title: "Complete End-to-End Product Development",
-    description: "Full product development lifecycle from concept to production, managing all aspects of hardware, firmware, and software integration. One team, complete solution.",
-    icon: "🚀"
-  }
+ {id:"embedded",slug:"embedded-systems",n:"01",icon:"⌘",title:"Embedded Systems Development",desc:"Microcontroller-based systems designed around product requirements, interfaces and operating constraints.",items:["MCU and system architecture","Peripheral and sensor integration","Low-power and real-time considerations","Hardware–software integration"]},
+ {id:"firmware",slug:"firmware-development",n:"02",icon:"</>",title:"Firmware Architecture & Development",desc:"Maintainable firmware for connected and standalone electronic products.",items:["Embedded C / C++ development","Device drivers and peripheral interfaces","Communication protocol integration","Debugging, optimization and validation"]},
+ {id:"hardware",slug:"pcb-hardware",n:"03",icon:"▱",title:"PCB Design & Hardware Engineering",desc:"Electronics design and board-level engineering to support reliable product prototypes.",items:["Schematic and component planning","PCB layout and design review","Hardware bring-up and debugging","Prototype integration support"]},
+ {id:"iot",slug:"iot-development",n:"04",icon:"⌁",title:"IoT Product Development",desc:"Connected device development combining embedded hardware, communication and application-level integration.",items:["Sensor and edge-device integration","Wi-Fi, BLE, cellular and LPWAN options","Device-to-cloud integration","Telemetry and monitoring workflows"]},
+ {id:"mechanical",slug:"mechanical-design",n:"05",icon:"◇",title:"Mechanical Design & Integration",desc:"Mechanical considerations that help electronics become practical, usable products.",items:["Enclosure and packaging coordination","Electronics-mechanical integration","Prototype fit and interface reviews","Design-for-assembly considerations"]},
+ {id:"product",slug:"product-engineering",n:"06",icon:"↗",title:"End-to-End Product Engineering",desc:"Coordinated engineering support across the stages required to move an idea toward a validated product.",items:["Requirements and feasibility discussions","System architecture and design","Prototype development and integration","Testing and next-stage support"]}
 ];
 ---
-
-<BaseLayout 
-  title="Our Services - Apexion Electronics"
-  description="Embedded systems, firmware development, PCB design, IoT solutions, and complete end-to-end product development"
->
-  <section class="py-16 md:py-24" style="background-color: #0F1F3D;">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center text-white">
-        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
-          Our Services
-        </h1>
-        <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
-          Engineering Excellence. Innovative Solutions.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="py-16 md:py-24 bg-gray-50">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-        {services.map((service) => (
-          <ServiceCard 
-            title={service.title}
-            description={service.description}
-            icon={service.icon}
-          />
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <CTASection 
-    title="Ready to Start Your Project?"
-    subtitle="Contact us today to discuss how we can help bring your engineering ideas to life"
-  />
+<BaseLayout title="Engineering Services | Apexion Electronics" description="Explore Apexion Electronics capabilities in embedded systems, firmware, PCB and hardware design, IoT and product engineering.">
+ <section class="page-hero"><div class="container"><div class="breadcrumb">Home / Services</div><span class="eyebrow">Engineering capabilities</span><h1>One engineering partner.<br/><span style="color:#e0bd75">Connected disciplines.</span></h1><p>From embedded firmware and electronics hardware to connected products, bring the right engineering capabilities together around your product requirements.</p><a class="btn btn-gold" href="/contact">Discuss a Requirement ↗</a></div></section>
+ <section class="section soft-section"><div class="container"><div class="service-grid">{services.map(s=><article id={s.id} class="service-card reveal"><div class="service-icon">{s.icon}</div><span class="eyebrow">{s.n} / Capability</span><h3>{s.title}</h3><p>{s.desc}</p><ul class="check-list">{s.items.map(i=><li>{i}</li>)}</ul><a href={`/services/${s.slug}`}>Explore service →</a></article>)}</div></div></section>
+ <section class="cta-band"><div class="container cta-inner"><div><span class="eyebrow">Not sure where to begin?</span><h2>Let's define the engineering path.</h2><p>Tell us what you're building and we'll start with the requirements and constraints.</p></div><a class="btn btn-gold" href="/contact">Start a Conversation ↗</a></div></section>
 </BaseLayout>
-
